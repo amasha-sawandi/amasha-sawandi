@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171125"/>
+      <stop offset="100%" stop-color="#503477"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#E9D5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="2" y="2" width="1196" height="316" rx="24"
+        fill="url(#background)" stroke="#A78BFA" stroke-width="3"/>
+
+  <!-- Moon -->
+  <circle cx="1030" cy="90" r="105" fill="url(#glow)"/>
+  <circle cx="1030" cy="90" r="43" fill="#E9D5FF"/>
+
+  <!-- Mountains -->
+  <path d="M580 316 L800 145 L930 250 L1050 160 L1196 250 V316 Z"
+        fill="#7651A1" opacity="0.5"/>
+
+  <path d="M650 316 L850 220 L970 280 L1100 215 L1196 280 V316 Z"
+        fill="#9872C6" opacity="0.3"/>
+
+  <!-- Stars -->
+  <g fill="#E9D5FF">
+    <circle cx="60" cy="30" r="2"/>
+    <circle cx="210" cy="70" r="2"/>
+    <circle cx="370" cy="25" r="1.5"/>
+    <circle cx="510" cy="65" r="2"/>
+    <circle cx="650" cy="35" r="2"/>
+    <circle cx="760" cy="95" r="1.5"/>
+    <circle cx="890" cy="45" r="2"/>
+    <circle cx="1140" cy="45" r="2"/>
+    <circle cx="1100" cy="160" r="1.5"/>
+    <circle cx="700" cy="180" r="2"/>
+    <circle cx="450" cy="270" r="2"/>
+    <circle cx="180" cy="285" r="1.5"/>
+    <animate attributeName="opacity"
+             values="0.3;1;0.3"
+             dur="4s"
+             repeatCount="indefinite"/>
+  </g>
+
+  <!-- Profile Text -->
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="55" y="65"
+          fill="#C4B5FD"
+          font-size="17"
+          letter-spacing="4">
+      LEARNING · BUILDING · GROWING
+    </text>
+
+    <text x="50" y="145"
+          fill="#FFFFFF"
+          font-size="68"
+          font-weight="bold">
+      Amasha Sawandi
+    </text>
+
+    <text x="55" y="195"
+          fill="#E9D5FF"
+          font-size="28">
+      IT Undergraduate at SLIIT
+    </text>
+
+    <text x="55" y="235"
+          fill="#D8B4FE"
+          font-size="22">
+      Aspiring IT Professional
+    </text>
+
+    <text x="55" y="280"
+          fill="#C4B5FD"
+          font-size="18">
+      Sri Lanka · Open to Internship Opportunities
+    </text>
+
+  </g>
+
+</svg>
