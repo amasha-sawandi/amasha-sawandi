@@ -44,7 +44,7 @@
           font-size="19">Commits</text>
     <text x="450" y="206" fill="#FFFFFF"
           text-anchor="end" font-size="21"
-          font-weight="bold">22</text>
+          font-weight="bold">24</text>
     
     <text x="40" y="249" fill="#DDD6FE"
           font-size="19">Pull Requests</text>
@@ -71,7 +71,7 @@
     <text x="730" y="175" text-anchor="middle"
           fill="#FFFFFF" font-size="40"
           font-weight="bold">
-      26
+      28
     </text>
 
     <line x1="525" y1="195" x2="935" y2="195"
