@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211638,100:8965CC&height=230&section=header&text=Amasha%20Sawandi&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IT%20Undergraduate%20at%20SLIIT&descAlignY=58&descSize=18"/>
+<img width="100%" src="./assets/banner.svg" alt="Amasha Sawandi - Profile Banner" />type=waving&color=0:211638,100:8965CC&height=230&section=header&text=Amasha%20Sawandi&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IT%20Undergraduate%20at%20SLIIT&descAlignY=58&descSize=18"/>
 
 ### Learning. Building. Growing.
 
