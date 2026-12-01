@@ -38,7 +38,6 @@ while True:
     for repo in repos:
         if (
             repo["private"]
-            or repo["fork"]
             or repo["archived"]
             or repo["name"].lower() == USERNAME.lower()
         ):
@@ -66,7 +65,7 @@ colors = [
     "#DDD6FE"
 ]
 
-height = 190 + len(items) * 65
+height = max(220, 190 + len(items) * 65)
 bars = ""
 rows = ""
 x = 40
@@ -143,7 +142,7 @@ svg = f"""
     <text x="500" y="{height-20}"
           text-anchor="middle"
           fill="#C4B5FD" font-size="14">
-      Automatically updated - Public repositories
+      Automatically updated - Public repositories including forks
     </text>
 
   </g>
