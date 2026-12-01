@@ -91,6 +91,24 @@
 
 <div align="center">
 
+<img width="100%" src="./assets/connect.svg" alt="Let's Connect" />
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/amasha-sawandi-a4a8a3387/">
+  <img src="https://img.shields.io/badge/LinkedIn-6D46A5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/amashasawandi09">
+  <img src="https://img.shields.io/badge/HackerRank-6D46A5?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+</a>
+
+<a href="https://github.com/amasha-sawandi">
+  <img src="https://img.shields.io/badge/GitHub-6D46A5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br><br>
+
 ### Thanks for visiting my profile! 💜
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211638,100:8965CC&height=100&section=footer"/>
