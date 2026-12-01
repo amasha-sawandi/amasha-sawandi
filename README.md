@@ -22,11 +22,14 @@
 
 ---
 
-## 🛠️ Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,react,nodejs,mongodb,mysql,git,github,vscode&perline=6"/>
+<img width="100%" src="./assets/tech-stack.svg" alt="Technologies and Tools" />
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=java,js,html,css,react,spring,nodejs,mysql,mongodb,git,github,vscode&perline=6" alt="Technology Icons" />
 
 </div>
 
