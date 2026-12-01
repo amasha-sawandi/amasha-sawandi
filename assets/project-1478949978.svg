@@ -1,0 +1,62 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="210"
+     viewBox="0 0 1000 210">
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181326"/>
+      <stop offset="100%" stop-color="#302044"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="206"
+        rx="18" fill="url(#bg)"
+        stroke="#A78BFA" stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="35" y="35" fill="#C4B5FD"
+          font-size="13" font-weight="bold">
+      GITHUB PROJECT
+    </text>
+
+    <text x="35" y="78" fill="#FFFFFF"
+          font-size="30" font-weight="bold">
+      taskflow
+    </text>
+
+    <text x="35" y="115" fill="#DDD6FE"
+          font-size="18">
+      A modern task management web application built with Spring Boot,...
+    </text>
+
+    <line x1="35" y1="137" x2="965" y2="137"
+          stroke="#594477"/>
+
+    <circle cx="43" cy="173" r="6"
+            fill="#A78BFA"/>
+
+    <text x="58" y="179" fill="#DDD6FE"
+          font-size="16">
+      CSS
+    </text>
+
+    <text x="450" y="179" fill="#C4B5FD"
+          font-size="16">
+      Stars: 0
+    </text>
+
+    <text x="600" y="179" fill="#C4B5FD"
+          font-size="16">
+      Forks: 0
+    </text>
+
+    <text x="965" y="179" text-anchor="end"
+          fill="#E9D5FF" font-size="16">
+      View Repository
+    </text>
+
+  </g>
+</svg>
