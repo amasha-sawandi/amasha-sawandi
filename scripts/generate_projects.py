@@ -1,4 +1,3 @@
-
 import json
 import os
 import urllib.request
@@ -44,7 +43,6 @@ while True:
 projects = [
     repo for repo in repositories
     if not repo["private"]
-    and not repo["fork"]
     and not repo["archived"]
     and repo["name"].lower() != USERNAME.lower()
 ]
