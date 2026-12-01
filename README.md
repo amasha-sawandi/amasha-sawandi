@@ -32,13 +32,13 @@
 
 ---
 
-## 📂 Featured Projects
 
-### TaskFlow
+## 🚀 Featured Projects
 
-A personal software development project.
+<!-- PROJECTS:START -->
 
-[View Repository](https://github.com/amasha-sawandi/taskflow)
+<!-- PROJECTS:END -->
+
 
 ---
 
