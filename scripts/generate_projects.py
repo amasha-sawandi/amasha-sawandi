@@ -24,6 +24,20 @@ PROJECT_DETAILS = {
         "label": "MY CONTRIBUTION",
         "detail": "X-Ray Lab Assistant Module"
     },
+
+    "aiml-loan-prediction": {
+        "title": "Loan Prediction System",
+        "type": "ACADEMIC GROUP PROJECT",
+        "description": (
+            "An AI and Machine Learning based system for "
+            "predicting loan approval or rejection using "
+            "applicant data."
+        ),
+        "label": "MY CONTRIBUTION",
+        "detail": "Data Preprocessing",
+        "technologies": "Python | Jupyter Notebook"
+    },
+
     "taskflow": {
         "title": "TaskFlow",
         "type": "PERSONAL PROJECT",
@@ -111,7 +125,8 @@ for repo in projects:
     )
 
     language_text = escape(
-        " | ".join(sorted_languages[:4])
+        custom.get("technologies")
+        or " | ".join(sorted_languages[:4])
         or repo.get("language")
         or "Not specified"
     )
