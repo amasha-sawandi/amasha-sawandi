@@ -55,13 +55,12 @@
 
 ---
 
-## 📊 GitHub Activity
 
-<div align="center">
+## 📊 GitHub Statistics & Activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=amasha-sawandi&show_icons=true&theme=tokyonight&hide_border=true"/>
+<!-- STATS:START -->
 
-</div>
+<!-- STATS:END -->
 
 ---
 
