@@ -47,6 +47,18 @@
 
 ---
 
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/amasha-sawandi/amasha-sawandi/output/github-snake.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+
+
+---
+
 ## 🏆 Certifications & Learning
 
 - Currently developing my programming and problem-solving skills.
