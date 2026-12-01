@@ -47,6 +47,17 @@
 
 ---
 
+## 💻 Repository Languages
+
+<div align="center">
+
+<img width="100%" src="./assets/languages.svg" alt="Most Used Languages" />
+
+</div>
+
+---
+
+
 ## 🐍 Contribution Activity
 
 <div align="center">
