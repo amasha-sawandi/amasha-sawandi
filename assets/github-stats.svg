@@ -1,0 +1,106 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="365"
+     viewBox="0 0 1000 365">
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181326"/>
+      <stop offset="100%" stop-color="#302044"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="361"
+        rx="20" fill="url(#bg)"
+        stroke="#A78BFA" stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="40" y="45" fill="#C4B5FD"
+          font-size="14" font-weight="bold">
+      GITHUB ACTIVITY
+    </text>
+
+    <text x="40" y="80" fill="#FFFFFF"
+          font-size="28" font-weight="bold">
+      GitHub Statistics
+    </text>
+
+    
+    <text x="40" y="120" fill="#DDD6FE"
+          font-size="19">Public Repositories</text>
+    <text x="450" y="120" fill="#FFFFFF"
+          text-anchor="end" font-size="21"
+          font-weight="bold">2</text>
+    
+    <text x="40" y="163" fill="#DDD6FE"
+          font-size="19">Followers</text>
+    <text x="450" y="163" fill="#FFFFFF"
+          text-anchor="end" font-size="21"
+          font-weight="bold">0</text>
+    
+    <text x="40" y="206" fill="#DDD6FE"
+          font-size="19">Commits</text>
+    <text x="450" y="206" fill="#FFFFFF"
+          text-anchor="end" font-size="21"
+          font-weight="bold">15</text>
+    
+    <text x="40" y="249" fill="#DDD6FE"
+          font-size="19">Pull Requests</text>
+    <text x="450" y="249" fill="#FFFFFF"
+          text-anchor="end" font-size="21"
+          font-weight="bold">0</text>
+    
+    <text x="40" y="292" fill="#DDD6FE"
+          font-size="19">Issues</text>
+    <text x="450" y="292" fill="#FFFFFF"
+          text-anchor="end" font-size="21"
+          font-weight="bold">0</text>
+    
+
+    <rect x="500" y="95" width="460" height="225"
+          rx="15" fill="#38294F"
+          stroke="#594477"/>
+
+    <text x="730" y="125" text-anchor="middle"
+          fill="#C4B5FD" font-size="14">
+      TOTAL CONTRIBUTIONS
+    </text>
+
+    <text x="730" y="175" text-anchor="middle"
+          fill="#FFFFFF" font-size="40"
+          font-weight="bold">
+      18
+    </text>
+
+    <line x1="525" y1="195" x2="935" y2="195"
+          stroke="#594477"/>
+
+    <text x="615" y="250" text-anchor="middle"
+          fill="#FFFFFF" font-size="34">
+      1
+    </text>
+
+    <text x="845" y="250" text-anchor="middle"
+          fill="#FFFFFF" font-size="34">
+      1
+    </text>
+
+    <text x="615" y="280" text-anchor="middle"
+          fill="#C4B5FD" font-size="16">
+      Current Streak
+    </text>
+
+    <text x="845" y="280" text-anchor="middle"
+          fill="#C4B5FD" font-size="16">
+      Longest Streak
+    </text>
+
+    <text x="500" y="345" text-anchor="middle"
+          fill="#C4B5FD" font-size="13">
+      Activity: Last 365 days · Automatically updated
+    </text>
+
+  </g>
+</svg>

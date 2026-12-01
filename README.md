@@ -60,6 +60,8 @@
 
 <!-- STATS:START -->
 
+![GitHub Statistics](./assets/github-stats.svg)
+
 <!-- STATS:END -->
 
 ---
