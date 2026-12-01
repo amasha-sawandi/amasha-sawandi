@@ -14,13 +14,11 @@
 
 ---
 
-## 👩‍💻 About Me
+<div align="center">
 
-- 🎓 Currently pursuing a degree in Information Technology at SLIIT.
-- 💻 Interested in software development and web technologies.
-- 🌱 Currently improving my Java, Spring Boot and database skills.
-- 🚀 Building practical projects to strengthen my technical knowledge.
-- 🤝 Open to internship and learning opportunities.
+<img width="100%" src="./assets/about.svg" alt="About Me" />
+
+</div>
 
 ---
 
