@@ -40,11 +40,13 @@
 
 <!-- PROJECTS:START -->
 
+[![personal-portfolio](./assets/project-1481026031.svg)](https://github.com/amasha-sawandi/personal-portfolio)
+
+[![taskflow](./assets/project-1478949978.svg)](https://github.com/amasha-sawandi/taskflow)
+
 [![aiml-loan-prediction](./assets/project-1479505632.svg)](https://github.com/amasha-sawandi/aiml-loan-prediction)
 
 [![dental-management-system](./assets/project-1479420616.svg)](https://github.com/amasha-sawandi/dental-management-system)
-
-[![taskflow](./assets/project-1478949978.svg)](https://github.com/amasha-sawandi/taskflow)
 
 <!-- PROJECTS:END -->
 
