@@ -1,0 +1,93 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="315"
+     viewBox="0 0 1000 315">
+
+  <defs>
+    <linearGradient id="bg"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181326"/>
+      <stop offset="100%" stop-color="#302044"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2"
+        width="996" height="311"
+        rx="20"
+        fill="url(#bg)"
+        stroke="#A78BFA"
+        stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="35" y="35"
+          fill="#C4B5FD"
+          font-size="14"
+          font-weight="bold">
+      GITHUB PROJECT
+    </text>
+
+    <text x="35" y="78"
+          fill="#FFFFFF"
+          font-size="30"
+          font-weight="bold">
+      ceyloncart
+    </text>
+
+    
+        <text x="35" y="115"
+              fill="#DDD6FE"
+              font-size="18">
+          Multi-vendor e-commerce mobile and web platform built with MERN Stack and React
+        </text>
+        
+        <text x="35" y="140"
+              fill="#DDD6FE"
+              font-size="18">
+          Native.
+        </text>
+        
+
+    <line x1="35" y1="165"
+          x2="965" y2="165"
+          stroke="#594477"/>
+
+    <text x="35" y="195"
+          fill="#C4B5FD"
+          font-size="13"
+          font-weight="bold">
+      LANGUAGES
+    </text>
+
+    <text x="35" y="225"
+          fill="#FFFFFF"
+          font-size="20"
+          font-weight="bold">
+      JavaScript
+    </text>
+
+    <line x1="35" y1="250"
+          x2="965" y2="250"
+          stroke="#594477"/>
+
+    <circle cx="43"
+            cy="279"
+            r="6"
+            fill="#A78BFA"/>
+
+    <text x="58" y="285"
+          fill="#DDD6FE"
+          font-size="16">
+      JavaScript
+    </text>
+
+    <text x="965" y="285"
+          text-anchor="end"
+          fill="#E9D5FF"
+          font-size="16">
+      View Repository
+    </text>
+
+  </g>
+</svg>

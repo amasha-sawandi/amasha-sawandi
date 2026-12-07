@@ -40,6 +40,8 @@
 
 <!-- PROJECTS:START -->
 
+[![ceyloncart](./assets/project-1486051894.svg)](https://github.com/amasha-sawandi/ceyloncart)
+
 [![personal-portfolio](./assets/project-1481026031.svg)](https://github.com/amasha-sawandi/personal-portfolio)
 
 [![taskflow](./assets/project-1478949978.svg)](https://github.com/amasha-sawandi/taskflow)

@@ -32,7 +32,7 @@
           font-size="19">Public Repositories</text>
     <text x="450" y="120" fill="#FFFFFF"
           text-anchor="end" font-size="21"
-          font-weight="bold">5</text>
+          font-weight="bold">6</text>
     
     <text x="40" y="163" fill="#DDD6FE"
           font-size="19">Followers</text>
@@ -44,7 +44,7 @@
           font-size="19">Commits</text>
     <text x="450" y="206" fill="#FFFFFF"
           text-anchor="end" font-size="21"
-          font-weight="bold">37</text>
+          font-weight="bold">41</text>
     
     <text x="40" y="249" fill="#DDD6FE"
           font-size="19">Pull Requests</text>
@@ -71,7 +71,7 @@
     <text x="730" y="175" text-anchor="middle"
           fill="#FFFFFF" font-size="40"
           font-weight="bold">
-      43
+      48
     </text>
 
     <line x1="525" y1="195" x2="935" y2="195"
@@ -79,7 +79,7 @@
 
     <text x="615" y="250" text-anchor="middle"
           fill="#FFFFFF" font-size="34">
-      0
+      2
     </text>
 
     <text x="845" y="250" text-anchor="middle"
