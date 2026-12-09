@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="./assets/banner.svg" alt="Amasha Sawandi - Profile Banner" />
@@ -22,7 +21,6 @@
 
 ---
 
-
 <div align="center">
 
 <img width="100%" src="./assets/tech-stack.svg" alt="Technologies and Tools" />
@@ -34,7 +32,6 @@
 </div>
 
 ---
-
 
 ## 🚀 Featured Projects
 
@@ -52,7 +49,6 @@
 
 <!-- PROJECTS:END -->
 
-
 ---
 
 ## 💻 Repository Languages
@@ -65,7 +61,6 @@
 
 ---
 
-
 ## 🐍 Contribution Activity
 
 <div align="center">
@@ -74,18 +69,30 @@
 
 </div>
 
-
-
 ---
 
 ## 🏆 Certifications & Learning
 
-- Currently developing my programming and problem-solving skills.
-- Preparing for HackerRank skill certifications.
-- Planning to complete additional professional certificate courses.
+### Professional Certifications
+
+<div align="center">
+
+[![Java Basic Certified](https://img.shields.io/badge/HackerRank-Java%20(Basic)%20Certified-6D46A5?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/c061e17152e8)
+
+</div>
+
+| Certification | Issuing Organization | Date | Credential |
+|:---|:---|:---|:---|
+| ☕ Java (Basic) | HackerRank | December 2026 | [View Certificate](https://www.hackerrank.com/certificates/c061e17152e8) |
+
+### Continuous Learning
+
+- Developing my programming and problem-solving skills.
+- Strengthening my knowledge of Java and object-oriented programming.
+- Working towards additional professional certifications.
+- Building practical full-stack software projects.
 
 ---
-
 
 ## 📊 GitHub Statistics & Activity
 
