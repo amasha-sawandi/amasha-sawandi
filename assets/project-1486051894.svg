@@ -64,7 +64,7 @@
           fill="#FFFFFF"
           font-size="20"
           font-weight="bold">
-      JavaScript
+      JavaScript | TypeScript | CSS
     </text>
 
     <line x1="35" y1="250"
@@ -79,7 +79,7 @@
     <text x="58" y="285"
           fill="#DDD6FE"
           font-size="16">
-      JavaScript
+      JavaScript | TypeScript | CSS
     </text>
 
     <text x="965" y="285"
