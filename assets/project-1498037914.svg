@@ -1,0 +1,99 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="340"
+     viewBox="0 0 1000 340">
+
+  <defs>
+    <linearGradient id="bg"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181326"/>
+      <stop offset="100%" stop-color="#302044"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2"
+        width="996" height="336"
+        rx="20"
+        fill="url(#bg)"
+        stroke="#A78BFA"
+        stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="35" y="35"
+          fill="#C4B5FD"
+          font-size="14"
+          font-weight="bold">
+      GITHUB PROJECT
+    </text>
+
+    <text x="35" y="78"
+          fill="#FFFFFF"
+          font-size="30"
+          font-weight="bold">
+      powerpilot-energy-analyzer
+    </text>
+
+    
+        <text x="35" y="115"
+              fill="#DDD6FE"
+              font-size="18">
+          PowerPilot is a smart household electricity consumption and cost analyzer designed to
+        </text>
+        
+        <text x="35" y="140"
+              fill="#DDD6FE"
+              font-size="18">
+          track energy usage, estimate electricity bills, and provide energy-saving
+        </text>
+        
+        <text x="35" y="165"
+              fill="#DDD6FE"
+              font-size="18">
+          recommendations using React, Node.js, Python, and MySQL.
+        </text>
+        
+
+    <line x1="35" y1="190"
+          x2="965" y2="190"
+          stroke="#594477"/>
+
+    <text x="35" y="220"
+          fill="#C4B5FD"
+          font-size="13"
+          font-weight="bold">
+      LANGUAGES
+    </text>
+
+    <text x="35" y="250"
+          fill="#FFFFFF"
+          font-size="20"
+          font-weight="bold">
+      See repository for details
+    </text>
+
+    <line x1="35" y1="275"
+          x2="965" y2="275"
+          stroke="#594477"/>
+
+    <circle cx="43"
+            cy="304"
+            r="6"
+            fill="#A78BFA"/>
+
+    <text x="58" y="310"
+          fill="#DDD6FE"
+          font-size="16">
+      Not specified
+    </text>
+
+    <text x="965" y="310"
+          text-anchor="end"
+          fill="#E9D5FF"
+          font-size="16">
+      View Repository
+    </text>
+
+  </g>
+</svg>

@@ -37,6 +37,8 @@
 
 <!-- PROJECTS:START -->
 
+[![powerpilot-energy-analyzer](./assets/project-1498037914.svg)](https://github.com/amasha-sawandi/powerpilot-energy-analyzer)
+
 [![ceyloncart](./assets/project-1486051894.svg)](https://github.com/amasha-sawandi/ceyloncart)
 
 [![personal-portfolio](./assets/project-1481026031.svg)](https://github.com/amasha-sawandi/personal-portfolio)
