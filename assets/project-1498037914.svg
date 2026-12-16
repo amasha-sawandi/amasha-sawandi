@@ -70,7 +70,7 @@
           fill="#FFFFFF"
           font-size="20"
           font-weight="bold">
-      See repository for details
+      JavaScript | CSS | Python | HTML
     </text>
 
     <line x1="35" y1="275"
@@ -85,7 +85,7 @@
     <text x="58" y="310"
           fill="#DDD6FE"
           font-size="16">
-      Not specified
+      JavaScript | CSS | Python | HTML
     </text>
 
     <text x="965" y="310"
