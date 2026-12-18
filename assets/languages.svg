@@ -22,31 +22,31 @@
 
     
     <rect x="40" y="105"
-          width="542.9118098708891" height="18"
+          width="433.0798257011053" height="18"
           fill="#A78BFA"/>
     
-    <rect x="582.9118098708891" y="105"
-          width="194.72503972239417" height="18"
+    <rect x="473.0798257011053" y="105"
+          width="316.5775477847639" height="18"
           fill="#E9A5C8"/>
     
-    <rect x="777.6368495932833" y="105"
-          width="82.10919943217353" height="18"
+    <rect x="789.6573734858691" y="105"
+          width="76.16948598072723" height="18"
           fill="#7965CB"/>
     
-    <rect x="859.7460490254568" y="105"
-          width="64.60973179415757" height="18"
+    <rect x="865.8268594665964" y="105"
+          width="65.61162907817396" height="18"
           fill="#D8B4FE"/>
     
-    <rect x="924.3557808196144" y="105"
-          width="20.875860290058835" height="18"
+    <rect x="931.4384885447703" y="105"
+          width="16.652638184329316" height="18"
           fill="#818CF8"/>
     
-    <rect x="945.2316411096733" y="105"
-          width="14.11853584764757" height="18"
+    <rect x="948.0911267290996" y="105"
+          width="11.390510536947207" height="18"
           fill="#C084FC"/>
     
-    <rect x="959.3501769573209" y="105"
-          width="0.6498230426791494" height="18"
+    <rect x="959.4816372660468" y="105"
+          width="0.5183627339530046" height="18"
           fill="#DDD6FE"/>
     
 
@@ -61,13 +61,13 @@
 
     <text x="960" y="170" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      59.0%
+      47.1%
     </text>
 
     <rect x="40" y="185" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="185" width="542.9118098708891"
+    <rect x="40" y="185" width="433.0798257011053"
           height="8" rx="4" fill="#A78BFA"/>
     
     <circle cx="48" cy="230" r="6"
@@ -80,13 +80,13 @@
 
     <text x="960" y="235" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      21.2%
+      34.4%
     </text>
 
     <rect x="40" y="250" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="250" width="194.72503972239417"
+    <rect x="40" y="250" width="316.5775477847639"
           height="8" rx="4" fill="#E9A5C8"/>
     
     <circle cx="48" cy="295" r="6"
@@ -94,18 +94,18 @@
 
     <text x="65" y="300" fill="#FFFFFF"
           font-size="20">
-      HTML
+      JavaScript
     </text>
 
     <text x="960" y="300" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      8.9%
+      8.3%
     </text>
 
     <rect x="40" y="315" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="315" width="82.10919943217353"
+    <rect x="40" y="315" width="76.16948598072723"
           height="8" rx="4" fill="#7965CB"/>
     
     <circle cx="48" cy="360" r="6"
@@ -113,18 +113,18 @@
 
     <text x="65" y="365" fill="#FFFFFF"
           font-size="20">
-      JavaScript
+      HTML
     </text>
 
     <text x="960" y="365" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      7.0%
+      7.1%
     </text>
 
     <rect x="40" y="380" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="380" width="64.60973179415757"
+    <rect x="40" y="380" width="65.61162907817396"
           height="8" rx="4" fill="#D8B4FE"/>
     
     <circle cx="48" cy="425" r="6"
@@ -137,13 +137,13 @@
 
     <text x="960" y="430" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      2.3%
+      1.8%
     </text>
 
     <rect x="40" y="445" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="445" width="20.875860290058835"
+    <rect x="40" y="445" width="16.652638184329316"
           height="8" rx="4" fill="#818CF8"/>
     
     <circle cx="48" cy="490" r="6"
@@ -156,13 +156,13 @@
 
     <text x="960" y="495" fill="#DDD6FE"
           font-size="18" text-anchor="end">
-      1.5%
+      1.2%
     </text>
 
     <rect x="40" y="510" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="510" width="14.11853584764757"
+    <rect x="40" y="510" width="11.390510536947207"
           height="8" rx="4" fill="#C084FC"/>
     
     <circle cx="48" cy="555" r="6"
@@ -181,7 +181,7 @@
     <rect x="40" y="575" width="920"
           height="8" rx="4" fill="#38294F"/>
 
-    <rect x="40" y="575" width="0.6498230426791494"
+    <rect x="40" y="575" width="0.5183627339530046"
           height="8" rx="4" fill="#DDD6FE"/>
     
 

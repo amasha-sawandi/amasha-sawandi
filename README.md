@@ -37,6 +37,10 @@
 
 <!-- PROJECTS:START -->
 
+[![Smart-AQMC-System](./assets/project-1500560694.svg)](https://github.com/amasha-sawandi/Smart-AQMC-System)
+
+[![petspa](./assets/project-1500558839.svg)](https://github.com/amasha-sawandi/petspa)
+
 [![powerpilot-energy-analyzer](./assets/project-1498037914.svg)](https://github.com/amasha-sawandi/powerpilot-energy-analyzer)
 
 [![ceyloncart](./assets/project-1486051894.svg)](https://github.com/amasha-sawandi/ceyloncart)
