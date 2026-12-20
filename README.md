@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="100%" src="./assets/banner.svg" alt="Amasha Sawandi - Profile Banner" />
@@ -79,9 +80,11 @@
 
 ## 🏆 Certifications & Learning
 
-### Professional Certifications
+### 🎓 Certifications
 
 <div align="center">
+
+[![AI ML Engineer](https://img.shields.io/badge/SLIIT-AI%2FML%20Engineer%20Stage%201-6D46A5?style=for-the-badge&logo=python&logoColor=white)](https://code.sliit.org/certificates/wkkyhkpav2)
 
 [![Java Basic Certified](https://img.shields.io/badge/HackerRank-Java%20(Basic)%20Certified-6D46A5?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/c061e17152e8)
 
@@ -89,12 +92,33 @@
 
 | Certification | Issuing Organization | Date | Credential |
 |:---|:---|:---|:---|
+| 🤖 AI/ML Engineer – Stage 1 | SLIIT | December 2026 | [View Certificate](https://code.sliit.org/certificates/wkkyhkpav2) |
 | ☕ Java (Basic) | HackerRank | December 2026 | [View Certificate](https://www.hackerrank.com/certificates/c061e17152e8) |
 
-### Continuous Learning
+### 🍃 MongoDB University – Proofs of Completion
+
+<div align="center">
+
+![MongoDB](https://img.shields.io/badge/MongoDB-University-00684A?style=for-the-badge&logo=mongodb&logoColor=white)
+
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-6D46A5?style=flat-square&logo=mongodb&logoColor=white)
+![Performance](https://img.shields.io/badge/Performance%20Tools-6D46A5?style=flat-square&logo=mongodb&logoColor=white)
+![CRUD](https://img.shields.io/badge/CRUD%20Operations-6D46A5?style=flat-square&logo=mongodb&logoColor=white)
+
+</div>
+
+| Course | Issuing Organization | Date |
+|:---|:---|:---|
+| 🍃 Relational to Document Model | MongoDB University | March 2026 |
+| ⚡ Performance Tools and Techniques | MongoDB University | March 2026 |
+| 💾 CRUD Operations | MongoDB University | March 2026 |
+
+### 📚 Continuous Learning
 
 - Developing my programming and problem-solving skills.
 - Strengthening my knowledge of Java and object-oriented programming.
+- Exploring artificial intelligence and machine learning.
+- Improving my database management and optimization skills.
 - Working towards additional professional certifications.
 - Building practical full-stack software projects.
 
