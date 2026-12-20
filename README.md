@@ -15,7 +15,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/about.svg" alt="About Me" />
+<img width="100%" src="./assets/about.svg?v=winter2026"" alt="About Me" />
 
 </div>
 
