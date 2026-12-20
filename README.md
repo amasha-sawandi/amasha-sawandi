@@ -24,7 +24,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/tech-stack.svg" alt="Technologies and Tools" />
+<img width="100%" src="./assets/tech-stack.svg?v=20261220" alt="Technologies and Tools" />
 
 <br><br>
 
