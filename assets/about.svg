@@ -1,84 +1,396 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="390"
+     viewBox="0 0 1000 390">
 
   <defs>
+
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#181326"/>
-      <stop offset="100%" stop-color="#302044"/>
+      <stop offset="0%" stop-color="#100D1C"/>
+      <stop offset="55%" stop-color="#251638"/>
+      <stop offset="100%" stop-color="#493061"/>
     </linearGradient>
+
+    <linearGradient id="glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#594477"/>
+      <stop offset="100%" stop-color="#251B38"/>
+    </linearGradient>
+
+    <linearGradient id="snow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8C8FF"/>
+    </linearGradient>
+
+    <linearGradient id="heading">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#B69CFF" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#B69CFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="frame">
+      <rect x="2" y="2" width="996" height="386" rx="24"/>
+    </clipPath>
+
+    <!-- Snowflake -->
+
+    <g id="flake" stroke="#FFFFFF"
+       stroke-width="1.5" stroke-linecap="round">
+
+      <path d="M-8 0 H8 M0 -8 V8
+               M-6 -6 L6 6 M-6 6 L6 -6"/>
+
+    </g>
+
+    <!-- 3D Frosted Glass Card -->
+
+    <g id="winterCard">
+
+      <rect x="4" y="9" width="298" height="145"
+            rx="16" fill="#080610" opacity=".7"/>
+
+      <rect width="298" height="145"
+            rx="16" fill="url(#glass)"
+            stroke="#A78BFA"/>
+
+      <rect x="3" y="3" width="292" height="139"
+            rx="13" fill="none"
+            stroke="#FFFFFF" stroke-opacity=".12"/>
+
+      <!-- Snow on Card -->
+
+      <path d="M0 15 Q0 0 16 0 H282 Q298 0 298 15
+               Q280 22 263 13
+               Q246 5 230 15
+               Q214 23 198 13
+               Q182 5 166 15
+               Q150 22 134 13
+               Q118 5 102 15
+               Q86 23 70 13
+               Q54 5 38 15
+               Q18 23 0 15 Z"
+            fill="url(#snow)"/>
+
+    </g>
+
   </defs>
 
-  <rect x="2" y="2" width="996" height="326" rx="20"
-        fill="url(#bg)" stroke="#A78BFA" stroke-width="2"/>
+  <!-- Main Background -->
 
-  <g fill="#C4B5FD" opacity="0.6">
-    <circle cx="180" cy="22" r="2"/>
-    <circle cx="480" cy="40" r="2"/>
-    <circle cx="850" cy="28" r="2"/>
-    <circle cx="940" cy="100" r="2"/>
-    <circle cx="600" cy="120" r="2"/>
-    <circle cx="30" cy="280" r="2"/>
-    <circle cx="780" cy="305" r="2"/>
-    <circle cx="420" cy="290" r="2"/>
+  <rect x="2" y="2" width="996" height="386"
+        rx="24" fill="url(#bg)"
+        stroke="#A78BFA" stroke-width="2"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Purple Glow -->
+
+    <ellipse cx="500" cy="60" rx="420" ry="180"
+             fill="url(#glow)"/>
+
+    <circle cx="930" cy="70" r="90"
+            fill="url(#glow)"/>
+
+    <!-- Decorative Snowflakes -->
+
+    <g opacity=".65">
+
+      <use href="#flake"
+           transform="translate(900 45) scale(1.8)"/>
+
+      <use href="#flake"
+           transform="translate(950 95) scale(1.2)"/>
+
+      <use href="#flake"
+           transform="translate(825 95)"/>
+
+      <use href="#flake"
+           transform="translate(25 150)"/>
+
+      <use href="#flake"
+           transform="translate(980 320)"/>
+
+      <use href="#flake"
+           transform="translate(500 345)"/>
+
+    </g>
+
+    <!-- Profile Content -->
+
+    <g font-family="Arial, Helvetica, sans-serif">
+
+      <!-- Section Label -->
+
+      <text x="38" y="39"
+            fill="#C4B5FD" font-size="14"
+            font-weight="bold" letter-spacing="3">
+        ABOUT ME
+      </text>
+
+      <text x="962" y="39"
+            text-anchor="end"
+            fill="#C4B5FD" font-size="12"
+            letter-spacing="2">
+        DECEMBER EDITION
+      </text>
+
+      <!-- 3D Heading -->
+
+      <text x="41" y="94"
+            fill="#080610" opacity=".8"
+            font-size="36" font-weight="bold">
+        IT student. Passionate learner.
+      </text>
+
+      <text x="38" y="90"
+            fill="url(#heading)"
+            font-size="36" font-weight="bold">
+        IT student. Passionate learner.
+      </text>
+
+      <text x="38" y="125"
+            fill="#DDD6FE" font-size="20">
+        Turning ideas into practical software solutions.
+      </text>
+
+      <!-- STUDYING CARD -->
+
+      <g transform="translate(38 160)">
+
+        <use href="#winterCard"/>
+
+        <!-- Icon Background -->
+
+        <rect x="18" y="28" width="36" height="36"
+              rx="10" fill="#8B5CF6" opacity=".3"/>
+
+        <!-- Graduation Cap -->
+
+        <g transform="translate(36 44)"
+           stroke="#E9D5FF" stroke-width="2"
+           stroke-linejoin="round" fill="none">
+
+          <path d="M-14 -3 L0 -10 L14 -3 L0 4 Z"/>
+          <path d="M-8 1 V8 Q0 14 8 8 V1"/>
+          <path d="M14 -3 V8"/>
+
+        </g>
+
+        <text x="66" y="50"
+              fill="#C4B5FD"
+              font-size="14" font-weight="bold"
+              letter-spacing="1">
+          STUDYING
+        </text>
+
+        <text x="18" y="96"
+              fill="#FFFFFF" font-size="20"
+              font-weight="bold">
+          Information Technology
+        </text>
+
+        <text x="18" y="124"
+              fill="#DDD6FE" font-size="18">
+          SLIIT
+        </text>
+
+      </g>
+
+      <!-- BUILDING CARD -->
+
+      <g transform="translate(351 160)">
+
+        <use href="#winterCard"/>
+
+        <rect x="18" y="28" width="36" height="36"
+              rx="10" fill="#8B5CF6" opacity=".3"/>
+
+        <!-- Code Icon -->
+
+        <g transform="translate(36 46)"
+           stroke="#E9D5FF" stroke-width="2"
+           stroke-linecap="round"
+           stroke-linejoin="round" fill="none">
+
+          <path d="M-6 -8 L-14 0 L-6 8"/>
+          <path d="M6 -8 L14 0 L6 8"/>
+          <path d="M3 -11 L-3 11"/>
+
+        </g>
+
+        <text x="66" y="50"
+              fill="#C4B5FD"
+              font-size="14" font-weight="bold"
+              letter-spacing="1">
+          BUILDING
+        </text>
+
+        <text x="18" y="96"
+              fill="#FFFFFF" font-size="20"
+              font-weight="bold">
+          Software Projects
+        </text>
+
+        <text x="18" y="124"
+              fill="#DDD6FE" font-size="18">
+          Web Applications
+        </text>
+
+      </g>
+
+      <!-- EXPLORING CARD -->
+
+      <g transform="translate(664 160)">
+
+        <use href="#winterCard"/>
+
+        <rect x="18" y="28" width="36" height="36"
+              rx="10" fill="#8B5CF6" opacity=".3"/>
+
+        <!-- Database Icon -->
+
+        <g transform="translate(36 45)"
+           stroke="#E9D5FF" stroke-width="2"
+           fill="none">
+
+          <ellipse cx="0" cy="-8" rx="11" ry="4"/>
+
+          <path d="M-11 -8 V8
+                   Q0 16 11 8 V-8"/>
+
+          <path d="M-11 0 Q0 8 11 0"/>
+
+        </g>
+
+        <text x="66" y="50"
+              fill="#C4B5FD"
+              font-size="14" font-weight="bold"
+              letter-spacing="1">
+          EXPLORING
+        </text>
+
+        <text x="18" y="96"
+              fill="#FFFFFF" font-size="20"
+              font-weight="bold">
+          Java &amp; Spring Boot
+        </text>
+
+        <text x="18" y="124"
+              fill="#DDD6FE" font-size="18">
+          Database Technologies
+        </text>
+
+      </g>
+
+      <!-- Footer -->
+
+      <text x="38" y="353"
+            fill="#C4B5FD" font-size="16">
+        Sri Lanka
+      </text>
+
+      <!-- Internship Status -->
+
+      <rect x="610" y="329" width="352" height="36"
+            rx="18" fill="#2E2143"
+            stroke="#8B72C2"/>
+
+      <circle cx="630" cy="347" r="5"
+              fill="#86EFAC">
+
+        <animate attributeName="opacity"
+                 values="1;.3;1"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <text x="644" y="353"
+            fill="#E9D5FF" font-size="16">
+        Open to Internship Opportunities
+      </text>
+
+    </g>
+
+    <!-- Animated Snowfall -->
+
+    <g fill="#FFFFFF">
+
+      <circle cx="45" cy="0" r="3" opacity=".8">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="9s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="140" cy="0" r="2" opacity=".7">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="12s" begin="-4s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="250" cy="0" r="3.5" opacity=".7">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="10s" begin="-2s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="365" cy="0" r="2" opacity=".8">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="13s" begin="-6s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="480" cy="0" r="3" opacity=".7">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="11s" begin="-3s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="590" cy="0" r="2" opacity=".8">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="8s" begin="-5s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="710" cy="0" r="3.5" opacity=".7">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="12s" begin="-8s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="830" cy="0" r="2.5" opacity=".8">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="10s" begin="-1s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="955" cy="0" r="3" opacity=".9">
+        <animate attributeName="cy"
+                 from="-10" to="400"
+                 dur="11s" begin="-6s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <!-- Bottom Snow Layer -->
+
+    <path d="M0 380 Q75 369 150 380
+             T300 380 T450 380 T600 380
+             T750 380 T900 380 T1050 380
+             V390 H0 Z"
+          fill="url(#snow)" opacity=".95"/>
+
   </g>
 
-  <g font-family="Arial, sans-serif">
-
-    <text x="38" y="42" fill="#C4B5FD"
-          font-size="14" font-weight="bold">ABOUT ME</text>
-
-    <text x="38" y="90" fill="#FFFFFF"
-          font-size="34" font-weight="bold">
-      IT student. Passionate learner.
-    </text>
-
-    <text x="38" y="125" fill="#DDD6FE" font-size="20">
-      Turning ideas into practical software solutions.
-    </text>
-
-    <rect x="38" y="155" width="298" height="110" rx="12"
-          fill="#38294F" stroke="#594477"/>
-
-    <text x="56" y="182" fill="#C4B5FD"
-          font-size="13" font-weight="bold">STUDYING</text>
-    <text x="56" y="215" fill="#FFFFFF" font-size="18">
-      Information Technology
-    </text>
-    <text x="56" y="241" fill="#DDD6FE" font-size="17">
-      SLIIT
-    </text>
-
-    <rect x="351" y="155" width="298" height="110" rx="12"
-          fill="#38294F" stroke="#594477"/>
-
-    <text x="369" y="182" fill="#C4B5FD"
-          font-size="13" font-weight="bold">BUILDING</text>
-    <text x="369" y="215" fill="#FFFFFF" font-size="18">
-      Software Projects
-    </text>
-    <text x="369" y="241" fill="#DDD6FE" font-size="17">
-      Web Applications
-    </text>
-
-    <rect x="664" y="155" width="298" height="110" rx="12"
-          fill="#38294F" stroke="#594477"/>
-
-    <text x="682" y="182" fill="#C4B5FD"
-          font-size="13" font-weight="bold">EXPLORING</text>
-    <text x="682" y="215" fill="#FFFFFF" font-size="18">
-      Java &amp; Spring Boot
-    </text>
-    <text x="682" y="241" fill="#DDD6FE" font-size="17">
-      Database Technologies
-    </text>
-
-    <text x="38" y="305" fill="#C4B5FD" font-size="16">
-      Sri Lanka
-    </text>
-
-    <text x="962" y="305" text-anchor="end"
-          fill="#DDD6FE" font-size="16">
-      Open to Internship Opportunities
-    </text>
-
-  </g>
 </svg>
