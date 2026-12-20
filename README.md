@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/banner.svg" alt="Amasha Sawandi - Profile Banner" />
-
+<img width="100%" src="./assets/banner.svg?v=winter2026" alt="Amasha Sawandi - Profile Banner" />
 ### Learning. Building. Growing.
 
 🎓 IT Undergraduate | 💻 Aspiring IT Professional  
