@@ -1,99 +1,452 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="340"
-     viewBox="0 0 1000 340">
+     width="1000" height="391"
+     viewBox="0 0 1000 391">
 
   <defs>
+
     <linearGradient id="bg"
                     x1="0%" y1="0%"
                     x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#181326"/>
-      <stop offset="100%" stop-color="#302044"/>
+
+      <stop offset="0%"
+            stop-color="#100D1C"/>
+
+      <stop offset="55%"
+            stop-color="#251638"/>
+
+      <stop offset="100%"
+            stop-color="#493061"/>
+
     </linearGradient>
+
+    <linearGradient id="glass"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#594477"/>
+
+      <stop offset="100%"
+            stop-color="#281D3B"/>
+
+    </linearGradient>
+
+    <linearGradient id="snow"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#FFFFFF"/>
+
+      <stop offset="100%"
+            stop-color="#D8C8FF"/>
+
+    </linearGradient>
+
+    <linearGradient id="titleGradient">
+
+      <stop offset="0%"
+            stop-color="#FFFFFF"/>
+
+      <stop offset="100%"
+            stop-color="#C4B5FD"/>
+
+    </linearGradient>
+
+    <radialGradient id="glow">
+
+      <stop offset="0%"
+            stop-color="#B69CFF"
+            stop-opacity=".35"/>
+
+      <stop offset="100%"
+            stop-color="#B69CFF"
+            stop-opacity="0"/>
+
+    </radialGradient>
+
+    <clipPath id="frame">
+
+      <rect x="2" y="2"
+            width="996"
+            height="387"
+            rx="22"/>
+
+    </clipPath>
+
+    <g id="flake"
+       stroke="#FFFFFF"
+       stroke-width="1.5"
+       stroke-linecap="round">
+
+      <path d="M-8 0 H8 M0 -8 V8
+               M-6 -6 L6 6 M-6 6 L6 -6"/>
+
+    </g>
+
   </defs>
 
+  <!-- Main Background -->
+
   <rect x="2" y="2"
-        width="996" height="336"
-        rx="20"
+        width="996"
+        height="387"
+        rx="22"
         fill="url(#bg)"
         stroke="#A78BFA"
         stroke-width="2"/>
 
-  <g font-family="Arial, sans-serif">
+  <g clip-path="url(#frame)">
 
-    <text x="35" y="35"
-          fill="#C4B5FD"
-          font-size="14"
-          font-weight="bold">
-      FORKED PROJECT
-    </text>
+    <!-- Purple Glow -->
 
-    <text x="35" y="78"
-          fill="#FFFFFF"
-          font-size="30"
-          font-weight="bold">
-      Smart-AQMC-System
-    </text>
+    <ellipse cx="850" cy="60"
+             rx="250" ry="160"
+             fill="url(#glow)"/>
 
-    
-        <text x="35" y="115"
+    <!-- Top Snow Layer -->
+
+    <path d="M0 0 H1000 V13
+             Q975 25 950 13
+             T900 13 T850 13
+             T800 13 T750 13
+             T700 13 T650 13
+             T600 13 T550 13
+             T500 13 T450 13
+             T400 13 T350 13
+             T300 13 T250 13
+             T200 13 T150 13
+             T100 13 T50 13
+             T0 13 Z"
+          fill="url(#snow)"/>
+
+    <!-- Decorative Snowflakes -->
+
+    <g opacity=".55">
+
+      <use href="#flake"
+           transform="translate(930 75) scale(1.7)"/>
+
+      <use href="#flake"
+           transform="translate(875 105)"/>
+
+      <use href="#flake"
+           transform="translate(975 150)"/>
+
+      <use href="#flake"
+           transform="translate(20 336)"/>
+
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+
+      <!-- Project Type Badge -->
+
+      <rect x="35" y="28"
+            width="275" height="30"
+            rx="15"
+            fill="#594477"
+            stroke="#A78BFA"/>
+
+      <text x="172.5" y="48"
+            text-anchor="middle"
+            fill="#E9D5FF"
+            font-size="12"
+            font-weight="bold"
+            letter-spacing="1">
+        FORKED PROJECT
+      </text>
+
+      <!-- Winter Edition Label -->
+
+      <text x="960" y="48"
+            text-anchor="end"
+            fill="#C4B5FD"
+            font-size="12"
+            letter-spacing="2">
+        WINTER EDITION
+      </text>
+
+      <!-- Project Title -->
+
+      
+        <text x="39" y="104"
+              fill="#080610"
+              opacity=".8"
+              font-size="32"
+              font-weight="bold">
+          Smart-AQMC-System
+        </text>
+
+        <text x="35" y="100"
+              fill="url(#titleGradient)"
+              font-size="32"
+              font-weight="bold">
+          Smart-AQMC-System
+        </text>
+        
+
+      <!-- Description -->
+
+      
+        <text x="35" y="136"
               fill="#DDD6FE"
               font-size="18">
           Smart Appointment &amp; Queue Management System for clinics, developed as a university
         </text>
         
-        <text x="35" y="140"
+        <text x="35" y="161"
               fill="#DDD6FE"
               font-size="18">
           group project to streamline patient appointments, queue management, and clinic
         </text>
         
-        <text x="35" y="165"
+        <text x="35" y="186"
               fill="#DDD6FE"
               font-size="18">
           scheduling.
         </text>
         
 
-    <line x1="35" y1="190"
-          x2="965" y2="190"
-          stroke="#594477"/>
+      <!-- 3D Contribution Box Shadow -->
 
-    <text x="35" y="220"
-          fill="#C4B5FD"
-          font-size="13"
-          font-weight="bold">
-      LANGUAGES
-    </text>
+      <rect x="39"
+            y="227"
+            width="930"
+            height="90"
+            rx="14"
+            fill="#080610"
+            opacity=".65"/>
 
-    <text x="35" y="250"
-          fill="#FFFFFF"
-          font-size="20"
-          font-weight="bold">
-      TypeScript | JavaScript | CSS | HTML
-    </text>
+      <!-- Frosted Glass Box -->
 
-    <line x1="35" y1="275"
-          x2="965" y2="275"
-          stroke="#594477"/>
+      <rect x="35"
+            y="221"
+            width="930"
+            height="90"
+            rx="14"
+            fill="url(#glass)"
+            stroke="#8D72C5"/>
 
-    <circle cx="43"
-            cy="304"
-            r="6"
-            fill="#A78BFA"/>
+      <!-- Glass Highlight -->
 
-    <text x="58" y="310"
-          fill="#DDD6FE"
-          font-size="16">
-      TypeScript | JavaScript | CSS | HTML
-    </text>
+      <rect x="38"
+            y="224"
+            width="924"
+            height="84"
+            rx="11"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-opacity=".1"/>
 
-    <text x="965" y="310"
-          text-anchor="end"
-          fill="#E9D5FF"
-          font-size="16">
-      View Repository
-    </text>
+      <!-- Contribution Label -->
+
+      <text x="55"
+            y="248"
+            fill="#C4B5FD"
+            font-size="13"
+            font-weight="bold"
+            letter-spacing="1">
+        LANGUAGES
+      </text>
+
+      
+        <text x="55" y="278"
+              fill="#FFFFFF"
+              font-size="20"
+              font-weight="bold">
+          TypeScript | JavaScript | CSS | HTML
+        </text>
+        
+
+      <!-- Language Indicator -->
+
+      <circle cx="40"
+              cy="345"
+              r="5"
+              fill="#A78BFA"/>
+
+      
+        <text x="55" y="351"
+              fill="#DDD6FE"
+              font-size="16">
+          TypeScript | JavaScript | CSS | HTML
+        </text>
+        
+
+      <!-- Repository Button Shadow -->
+
+      <rect x="759"
+            y="329"
+            width="206"
+            height="36"
+            rx="18"
+            fill="#080610"
+            opacity=".6"/>
+
+      <!-- Repository Button -->
+
+      <rect x="755"
+            y="325"
+            width="206"
+            height="36"
+            rx="18"
+            fill="#594477"
+            stroke="#A78BFA"/>
+
+      <text x="858"
+            y="348"
+            text-anchor="middle"
+            fill="#FFFFFF"
+            font-size="15"
+            font-weight="bold">
+        View Repository →
+      </text>
+
+    </g>
+
+    <!-- Animated Snowfall -->
+
+    <g>
+      
+        <circle cx="25" cy="0"
+                r="2" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="9s"
+                   begin="0s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="110" cy="0"
+                r="3" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="12s"
+                   begin="-4s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="215" cy="0"
+                r="2" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="10s"
+                   begin="-2s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="325" cy="0"
+                r="3" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="14s"
+                   begin="-7s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="430" cy="0"
+                r="2" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="11s"
+                   begin="-3s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="540" cy="0"
+                r="3" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="8s"
+                   begin="-5s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="650" cy="0"
+                r="2" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="13s"
+                   begin="-8s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="760" cy="0"
+                r="3" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="10s"
+                   begin="-1s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="870" cy="0"
+                r="2" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="12s"
+                   begin="-6s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+        <circle cx="975" cy="0"
+                r="3" fill="#FFFFFF"
+                opacity=".65">
+
+          <animate attributeName="cy"
+                   from="-10" to="401"
+                   dur="11s"
+                   begin="-4s"
+                   repeatCount="indefinite"/>
+
+        </circle>
+        
+    </g>
+
+    <!-- Bottom Snow Layer -->
+
+    <path d="M0 381
+             Q75 371
+             150 381
+             T300 381
+             T450 381
+             T600 381
+             T750 381
+             T900 381
+             T1050 381
+             V391 H0 Z"
+          fill="url(#snow)"
+          opacity=".9"/>
 
   </g>
+
 </svg>

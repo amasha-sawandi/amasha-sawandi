@@ -37,21 +37,21 @@
 
 <!-- PROJECTS:START -->
 
-[![Smart-AQMC-System](./assets/project-1500560694.svg)](https://github.com/amasha-sawandi/Smart-AQMC-System)
+[![Smart-AQMC-System](./assets/project-1500560694.svg?v=3caf1dae1f)](https://github.com/amasha-sawandi/Smart-AQMC-System)
 
-[![petspa](./assets/project-1500558839.svg)](https://github.com/amasha-sawandi/petspa)
+[![petspa](./assets/project-1500558839.svg?v=60b2093ce2)](https://github.com/amasha-sawandi/petspa)
 
-[![powerpilot-energy-analyzer](./assets/project-1498037914.svg)](https://github.com/amasha-sawandi/powerpilot-energy-analyzer)
+[![powerpilot-energy-analyzer](./assets/project-1498037914.svg?v=f5ea4852ff)](https://github.com/amasha-sawandi/powerpilot-energy-analyzer)
 
-[![ceyloncart](./assets/project-1486051894.svg)](https://github.com/amasha-sawandi/ceyloncart)
+[![ceyloncart](./assets/project-1486051894.svg?v=ba1026cc8c)](https://github.com/amasha-sawandi/ceyloncart)
 
-[![personal-portfolio](./assets/project-1481026031.svg)](https://github.com/amasha-sawandi/personal-portfolio)
+[![personal-portfolio](./assets/project-1481026031.svg?v=11b481df3b)](https://github.com/amasha-sawandi/personal-portfolio)
 
-[![taskflow](./assets/project-1478949978.svg)](https://github.com/amasha-sawandi/taskflow)
+[![taskflow](./assets/project-1478949978.svg?v=84dbbdb61f)](https://github.com/amasha-sawandi/taskflow)
 
-[![aiml-loan-prediction](./assets/project-1479505632.svg)](https://github.com/amasha-sawandi/aiml-loan-prediction)
+[![aiml-loan-prediction](./assets/project-1479505632.svg?v=f9d0454596)](https://github.com/amasha-sawandi/aiml-loan-prediction)
 
-[![dental-management-system](./assets/project-1479420616.svg)](https://github.com/amasha-sawandi/dental-management-system)
+[![dental-management-system](./assets/project-1479420616.svg?v=1d99735e69)](https://github.com/amasha-sawandi/dental-management-system)
 
 <!-- PROJECTS:END -->
 
