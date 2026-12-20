@@ -1,183 +1,289 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="740"
-     viewBox="0 0 1000 740">
+     width="1000" height="620"
+     viewBox="0 0 1000 620">
 
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%"
-                    x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#181326"/>
-      <stop offset="100%" stop-color="#302044"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#100D1C"/>
+      <stop offset="55%" stop-color="#211631"/>
+      <stop offset="100%" stop-color="#392451"/>
     </linearGradient>
+
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#493661"/>
+      <stop offset="100%" stop-color="#21192F"/>
+    </linearGradient>
+
+    <linearGradient id="snow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8C8FF"/>
+    </linearGradient>
+
+    <linearGradient id="heading">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B69CFF"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#9D70FF" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#9D70FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="frame">
+      <rect x="2" y="2" width="996" height="616" rx="24"/>
+    </clipPath>
+
+    <g id="flake" stroke="#FFFFFF" stroke-width="1.5"
+       stroke-linecap="round">
+      <path d="M-7 0 H7 M0 -7 V7 M-5 -5 L5 5 M-5 5 L5 -5"/>
+    </g>
+
+    <g id="winterCard">
+      <rect x="4" y="9" width="448" height="116"
+            rx="15" fill="#08060F" opacity=".65"/>
+
+      <rect width="448" height="116" rx="15"
+            fill="url(#card)" stroke="#8D72C5"/>
+
+      <rect x="2" y="2" width="444" height="112"
+            rx="13" fill="none" stroke="#FFFFFF"
+            stroke-opacity=".08"/>
+
+      <path d="M0 14 Q0 0 15 0 H433 Q448 0 448 14
+               Q435 20 421 12
+               Q407 6 393 14
+               Q379 22 365 12
+               Q349 5 335 14
+               Q321 20 307 12
+               Q290 5 276 14
+               Q260 21 246 12
+               Q230 5 216 14
+               Q200 20 186 12
+               Q170 5 156 14
+               Q140 20 126 12
+               Q110 5 96 14
+               Q80 20 66 12
+               Q50 5 36 14
+               Q18 21 0 14 Z"
+            fill="url(#snow)"/>
+    </g>
   </defs>
 
-  <rect x="2" y="2" width="996" height="736"
-        rx="20" fill="url(#bg)"
+  <!-- Background -->
+  <rect x="2" y="2" width="996" height="616"
+        rx="24" fill="url(#bg)"
         stroke="#A78BFA" stroke-width="2"/>
 
-  <g font-family="Arial, sans-serif">
+  <g clip-path="url(#frame)">
 
-    <text x="38" y="40" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      MY TECH STACK
-    </text>
+    <ellipse cx="500" cy="100" rx="450" ry="210"
+             fill="url(#glow)"/>
 
-    <text x="38" y="85" fill="#FFFFFF"
-          font-size="34" font-weight="bold">
-      Technologies &amp; Tools
-    </text>
+    <!-- Animated Snowfall -->
+    <g fill="#FFFFFF">
 
-    <text x="38" y="118" fill="#DDD6FE"
-          font-size="18">
-      Technologies I use and continue to explore.
-    </text>
+      <circle cx="45" cy="-10" r="3" opacity=".8">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="9s" repeatCount="indefinite"/>
+      </circle>
 
-    <!-- Programming Languages -->
+      <circle cx="135" cy="120" r="2" opacity=".6">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="12s" begin="-4s" repeatCount="indefinite"/>
+      </circle>
 
-    <rect x="38" y="145" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+      <circle cx="245" cy="60" r="4" opacity=".7">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="10s" begin="-2s" repeatCount="indefinite"/>
+      </circle>
 
-    <text x="56" y="172" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      PROGRAMMING LANGUAGES
-    </text>
+      <circle cx="360" cy="180" r="2.5" opacity=".8">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="14s" begin="-7s" repeatCount="indefinite"/>
+      </circle>
 
-    <text x="56" y="208" fill="#FFFFFF"
-          font-size="19">
-      Java • JavaScript • Python
-    </text>
+      <circle cx="475" cy="40" r="3" opacity=".7">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="11s" begin="-3s" repeatCount="indefinite"/>
+      </circle>
 
-    <text x="56" y="236" fill="#FFFFFF"
-          font-size="19">
-      TypeScript • SQL
-    </text>
+      <circle cx="590" cy="150" r="2" opacity=".8">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="8s" begin="-5s" repeatCount="indefinite"/>
+      </circle>
 
-    <!-- Frontend Development -->
+      <circle cx="710" cy="90" r="3.5" opacity=".7">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="13s" begin="-8s" repeatCount="indefinite"/>
+      </circle>
 
-    <rect x="510" y="145" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+      <circle cx="830" cy="30" r="2.5" opacity=".8">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="10s" begin="-1s" repeatCount="indefinite"/>
+      </circle>
 
-    <text x="528" y="172" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      FRONTEND DEVELOPMENT
-    </text>
+      <circle cx="955" cy="200" r="3" opacity=".9">
+        <animate attributeName="cy" from="-10" to="630"
+                 dur="12s" begin="-6s" repeatCount="indefinite"/>
+      </circle>
 
-    <text x="528" y="208" fill="#FFFFFF"
-          font-size="19">
-      HTML5 • CSS3 • React • Bootstrap
-    </text>
+    </g>
 
-    <text x="528" y="236" fill="#FFFFFF"
-          font-size="19">
-      React Native • Expo • Thymeleaf
-    </text>
+    <!-- Decorative Snowflakes -->
+    <g opacity=".7">
+      <use href="#flake" transform="translate(80 65) scale(1.8)"/>
+      <use href="#flake" transform="translate(150 110)"/>
+      <use href="#flake" transform="translate(920 65) scale(1.8)"/>
+      <use href="#flake" transform="translate(850 110)"/>
+      <use href="#flake" transform="translate(30 350)"/>
+      <use href="#flake" transform="translate(970 440)"/>
+      <use href="#flake" transform="translate(500 555)"/>
+    </g>
 
-    <!-- Backend Development -->
+    <g font-family="Arial, sans-serif">
 
-    <rect x="38" y="275" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+      <!-- Header -->
+      <text x="500" y="37" text-anchor="middle"
+            fill="#C4B5FD" font-size="13"
+            font-weight="bold" letter-spacing="5">
+        DECEMBER EDITION
+      </text>
 
-    <text x="56" y="302" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      BACKEND DEVELOPMENT
-    </text>
+      <text x="500" y="82" text-anchor="middle"
+            fill="url(#heading)" font-size="40"
+            font-weight="bold">
+        Technologies &amp; Tools
+      </text>
 
-    <text x="56" y="338" fill="#FFFFFF"
-          font-size="19">
-      Spring Boot • Node.js • Express.js
-    </text>
+      <text x="500" y="113" text-anchor="middle"
+            fill="#DDD6FE" font-size="17">
+        Building ideas into reality
+      </text>
 
-    <text x="56" y="366" fill="#FFFFFF"
-          font-size="19">
-      REST APIs • JWT Authentication
-    </text>
+      <!-- Programming Languages -->
+      <g transform="translate(40 145)">
+        <use href="#winterCard"/>
 
-    <!-- Databases -->
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          01 / PROGRAMMING LANGUAGES
+        </text>
 
-    <rect x="510" y="275" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          Java · JavaScript · Python
+        </text>
 
-    <text x="528" y="302" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      DATABASES
-    </text>
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          TypeScript · SQL
+        </text>
+      </g>
 
-    <text x="528" y="338" fill="#FFFFFF"
-          font-size="19">
-      MySQL • MongoDB • SQL Server
-    </text>
+      <!-- Frontend -->
+      <g transform="translate(512 145)">
+        <use href="#winterCard"/>
 
-    <!-- AI and Machine Learning -->
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          02 / FRONTEND DEVELOPMENT
+        </text>
 
-    <rect x="38" y="405" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          React · React Native · Expo
+        </text>
 
-    <text x="56" y="432" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      AI &amp; MACHINE LEARNING
-    </text>
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          HTML5 · CSS3 · Bootstrap · Thymeleaf
+        </text>
+      </g>
 
-    <text x="56" y="468" fill="#FFFFFF"
-          font-size="19">
-      NumPy • Pandas
-    </text>
+      <!-- Backend -->
+      <g transform="translate(40 282)">
+        <use href="#winterCard"/>
 
-    <text x="56" y="496" fill="#FFFFFF"
-          font-size="19">
-      Scikit-learn • XGBoost
-    </text>
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          03 / BACKEND DEVELOPMENT
+        </text>
 
-    <!-- Software Development Concepts -->
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          Spring Boot · Node.js · Express.js
+        </text>
 
-    <rect x="510" y="405" width="452" height="115"
-          rx="12" fill="#38294F" stroke="#594477"/>
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          REST APIs · JWT Authentication
+        </text>
+      </g>
 
-    <text x="528" y="432" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      SOFTWARE DEVELOPMENT CONCEPTS
-    </text>
+      <!-- Databases -->
+      <g transform="translate(512 282)">
+        <use href="#winterCard"/>
 
-    <text x="528" y="468" fill="#FFFFFF"
-          font-size="19">
-      OOP • MVC • CRUD
-    </text>
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          04 / DATABASES
+        </text>
 
-    <text x="528" y="496" fill="#FFFFFF"
-          font-size="19">
-      Data Preprocessing
-    </text>
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          MySQL · MongoDB
+        </text>
 
-    <!-- Tools and Platforms -->
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          Microsoft SQL Server
+        </text>
+      </g>
 
-    <rect x="38" y="535" width="924" height="155"
-          rx="12" fill="#38294F" stroke="#594477"/>
+      <!-- Tools -->
+      <g transform="translate(40 419)">
+        <use href="#winterCard"/>
 
-    <text x="56" y="562" fill="#C4B5FD"
-          font-size="14" font-weight="bold">
-      TOOLS &amp; PLATFORMS
-    </text>
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          05 / DEVELOPER TOOLKIT
+        </text>
 
-    <text x="56" y="598" fill="#FFFFFF"
-          font-size="19">
-      Git • GitHub • Docker • VS Code • IntelliJ IDEA • Postman
-    </text>
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          Git · GitHub · Docker · Maven
+        </text>
 
-    <text x="56" y="628" fill="#FFFFFF"
-          font-size="19">
-      Maven • Vite • Railway • Jupyter Notebook
-    </text>
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          VS Code · IntelliJ IDEA · Postman
+        </text>
+      </g>
 
-    <text x="56" y="658" fill="#FFFFFF"
-          font-size="19">
-      MongoDB Atlas • GitHub Pages
-    </text>
+      <!-- AI and ML -->
+      <g transform="translate(512 419)">
+        <use href="#winterCard"/>
 
-    <!-- Footer -->
+        <text x="20" y="43" fill="#C4B5FD"
+              font-size="14" font-weight="bold">
+          06 / AI &amp; MACHINE LEARNING
+        </text>
 
-    <text x="500" y="720" text-anchor="middle"
-          fill="#C4B5FD" font-size="15">
-      Always learning · Always improving
-    </text>
+        <text x="20" y="75" fill="#FFFFFF" font-size="20">
+          Python · Pandas · NumPy
+        </text>
+
+        <text x="20" y="101" fill="#E4D9FA" font-size="18">
+          Scikit-learn · Jupyter Notebook
+        </text>
+      </g>
+
+      <!-- Footer -->
+      <text x="500" y="586" text-anchor="middle"
+            fill="#DDD6FE" font-size="16"
+            letter-spacing="1">
+        Keep learning. Keep building.
+      </text>
+
+    </g>
+
+    <!-- Snow at the bottom -->
+    <path d="M0 605 Q80 590 160 605
+             T320 605 T480 605 T640 605
+             T800 605 T1000 605
+             V620 H0 Z"
+          fill="url(#snow)" opacity=".9"/>
 
   </g>
 </svg>
